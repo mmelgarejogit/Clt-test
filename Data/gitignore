@@ -1,0 +1,18 @@
+# Build results
+bin/
+obj/
+
+# SQLite database
+*.db
+
+# Rider / Visual Studio
+.idea/
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
